@@ -1,5 +1,35 @@
 # Changelog
 
+## 2.2.0 (Forge 1.20.1 and NeoForge 1.21.1): Simpler menus and furniture
+
+**Simpler menus**
+
+- Customise now has four tabs, in order: House, Rooms, Look and Extras. Each shows the few settings most people change; the rest are under **More options**. Nothing was removed.
+- The crowded panel on the right is gone. A bar along the bottom says whether the house is ready, with Details, New look, Saved, Back and Place.
+- The catalogue shows less at once. Rooms and the full description are under **What's inside**, and the key list is behind **?**.
+- Plainer names: Form is now Shape, Architecture is Layout variety, Seed is Variation number, Surprise Me is New look and Presets is Saved.
+
+**New**
+
+- **Macaw's Furniture** (optional): turn it on under Extras and chairs, tables and kitchen counters use Macaw's pieces. Bamboo houses keep the vanilla blocks. Tested on Forge 1.20.1 only so far.
+- **One Wood Everywhere** (Look, More options): the wood you pick is used for every wooden part of the house.
+
+**Fixes**
+
+- Undo could duplicate blocks mined while a house was still going up, and could destroy a chest added during that time.
+- Building sites and Builder's Hammer extensions: several ways to lose items or get stuck, including the Hammer staying "busy" after its Mods page.
+- Menus: preset buttons you couldn't click, two placement previews at once, text running off the screen, pickers with no close button.
+- Houses: trophy heads facing the wall, anvils sticking out, floating items in combined rooms.
+
+**Good to know**
+
+- Old design codes (starting with 3-) build exactly the same house. Newer ones (4- and 6-) differ in small details only: anvils and trophy heads now face the right way, and combined rooms are tidied up. The mod tells you when that happens.
+- The network protocol changed: servers and players both need 2.2.
+
+**Versions**
+
+Minecraft 1.20.1 with Forge 47.1.0 or newer, and Minecraft 1.21.1 with NeoForge 21.1.1 or newer (separate files).
+
 ## 2.1.0 (Forge 1.20.1 and NeoForge 1.21.1): Watch it rise
 
 **What's new**

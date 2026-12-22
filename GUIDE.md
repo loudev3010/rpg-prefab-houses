@@ -40,7 +40,7 @@ The first five also have a hand-built signature house.
    ```
 
    It isn't used up when you place a house (servers can change that).
-2. Right-click it, or press **K**. Pick a style, then press **Place**, **Customise** or **Surprise me**.
+2. Right-click it, or press **K**. Pick a style, then press **Place**, **Customise**, **What's inside** or **New look** (a random design that builds).
 3. A ghost shows where the house will go: green means it fits, red means it doesn't, and the screen says why. If a nearby spot fits better, the ghost moves or turns the house there and says so.
    **R** rotates, **Shift + scroll** moves it up or down, left-click builds, right-click cancels.
 
@@ -57,10 +57,11 @@ Customise lets you change the size (Small to Massive), floors (1 to 5), rooms, b
 roof, doors and more. The preview updates as you go and can show the outside, a cutaway of each floor, a room
 plan, or the mine.
 
-The settings are in tabs: **Basics**, **Rooms**, **Underground**, **Exterior**, **Materials**, and **Mods** (only
-when a supported mod is installed). A gold dot marks every setting, and every tab, that differs from the card's own
-design; **Reset tab** puts that tab back. The right panel shows whether the house builds, its size, and its rooms
-folded by floor (click a floor to open it); **Surprise me**, **Presets** and **Place** are always there.
+The settings are in four tabs: **1. House**, **2. Rooms**, **3. Look** and **4. Extras**. Each shows the few settings
+most people change, with the rest under **More options**. A gold dot marks every setting, and every tab, that differs
+from the card's own design; **Reset tab** puts that tab back. The bar along the bottom says whether the house builds,
+with **Details** (size, height, price, rooms by floor and the variation number), **New look**, **Saved**, **Back**
+and **Place**.
 
 ![Customise](images/08-customise.jpg)
 
@@ -71,18 +72,18 @@ The **Rooms** view has a tab for each floor and colours the rooms by kind, with 
 If a house is too small for its style's rooms, it leaves out the ones that don't fit and names them; if even its
 main rooms don't fit, its big rooms go in a cellar under the garden, and as a last resort the rooms get a size
 smaller. A single-storey house keeps its big rooms in the basement (the **Rooms in the basement** option). Rooms
-you add yourself are never left out: if they don't fit, the right panel tells you why, for example "remove 2
-rooms". **Surprise me** only picks designs that build as asked.
+you add yourself are never left out: if they don't fit, the screen tells you why, for example "remove 2
+rooms". **New look** only picks designs that build as asked.
 
 Every size choice uses the same five sizes, **Small, Medium, Large, Huge and Massive**: the house, its room size,
 basement, mine, grounds and Builder's Hammer extensions. Hover a size setting to see what the size you chose
 measures. When one choice changes another (a Massive basement needs Large grounds), the screen tells you.
 
-Save designs you like under **Presets**. They work in every world.
+Save designs you like under **Saved**. They work in every world.
 
 Some options worth knowing:
 
-- **Form:** Classic, Offset (door and stairs to one side), Cottage, or Tiny.
+- **Shape:** Classic, Offset (door and stairs to one side), Cottage, or Tiny.
 - **Colour:** recolours the carpets, beds, banners and wool inside the house.
 - **Landscape:** Natural sets the house on a grassy mound with a winding path, flowers and trees.
 - **Terrain:** Terrain Adapted lays the house into the land around it; Flat Platform puts it on a level lot with
@@ -92,12 +93,15 @@ Some options worth knowing:
 - **Rooms:** every room has its own switch, and All On / All Off switches them all.
 - **Underground:** On / Off. Off builds the house wholly above ground: no basement, no rooms in it, no mine. Always
   on for cottages, the Swamp Manor, the Hillside Burrow and the Treehouse.
+- **One Wood Everywhere** (since 2.2): the wood you pick is used for every wooden part of the house.
+- **Macaw's Furniture** (since 2.2; needs Macaw's Furniture installed, under Extras): chairs, tables and kitchen
+  counters use Macaw's pieces. Bamboo houses keep the vanilla blocks. Tested on 1.20.1.
 - **Underground style:** turns the basement into a timber cellar, dwarven hall, crypt, grotto or arcane vault.
 - **Overgrowth, roof trim, wall details, garden props:** extra character for the outside.
-- **Mods > Tom's Simple Storage vault** (since 1.7.0; needs Tom's Simple Storage installed): fills the Storage Room
+- **Extras > Tom's Simple Storage vault** (since 1.7.0; needs Tom's Simple Storage installed): fills the Storage Room
   with 20 connected chests, an Inventory Connector, a Storage Terminal and a Crafting Terminal. In survival they are
   part of the price. Undo is refused while the vault holds items.
-- **Mods > Iron's Spells 'n Spellbooks** and **Mods > Forbidden & Arcanus: Hephaestus Forge** (since 1.8.0; each needs
+- **Extras > Iron's Spells 'n Spellbooks** and **Extras > Forbidden & Arcanus: Hephaestus Forge** (since 1.8.0; each needs
   its mod installed, either or both): the Magic Room gains Iron's Spells' Inscription Table, Scroll Forge and Arcane
   Anvil, and/or a working Hephaestus Forge on its full darkstone floor. The Magic Room grows only as much as they need
   (at least 11 x 13, 11 x 17 or 11 x 19 with both). In survival their blocks are part of the price (the forge as a
